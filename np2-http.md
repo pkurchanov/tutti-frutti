@@ -1,4 +1,4 @@
-- [HTTP semantics](https://www.rfc-editor.org/info/rfc9110/)
+- [HTTP Semantics](https://www.rfc-editor.org/info/rfc9110/)
 - [HTTP Caching](https://www.rfc-editor.org/info/rfc9111/)
 - [HTTP/1.1](https://www.rfc-editor.org/info/rfc9112/)
 - [HTTP/2](https://www.rfc-editor.org/info/rfc9113/)
