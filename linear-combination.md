@@ -1,0 +1,1 @@
+Linear combination of vectors $v,w$ = $cv+dw$ for any numbers $c,d$.
