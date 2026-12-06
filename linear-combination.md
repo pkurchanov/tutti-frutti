@@ -1,1 +1,1 @@
-A linear combination of [[vector]]s $v,w = cv+dw,$ for any [[scalar]]s $c,d$.
+A linear combination of [[vector]]s $v$ and $w$ is a [vector sum](vector-addition) $cv+dw$ for some [[scalar]]s $c$ and $d$.
