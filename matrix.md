@@ -1,3 +1,4 @@
-An $m \times n$ matrix is $n$ neatly-glued-together $m$-dimensional [[vector]]s. Which is $m$-wide and $n$-tall.
+An $m \times n$ matrix is a rectangular aggregate of [[scalar]]s that is $m$-tall and $n$-wide:
+![[matrix.png]]
 
-All combinations of its columns make up its [column space](column-space).
+All combinations of its columns make up its [column space](column-space). [Et cetera](fundamental-subspaces).
