@@ -1,1 +1,1 @@
-A vector is an element of a [vector space](vector-space). An ordered sequence of numbers. An arrow.
+A vector is an element of a [vector space](vector-space). You can [scale](scalar) it. Or [add it up](vector-addition) with some other vector. Or [do both](linear-combination), which kind of implicitly happens in the latter case anyway.
