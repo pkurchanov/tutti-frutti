@@ -1,1 +1,1 @@
-A transformation with uh some properties or others, we'll circle back to it I'm sure
+A linear transformation bends space while keeping straight lines straight and leaving the origin point alone.
