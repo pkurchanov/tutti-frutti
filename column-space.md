@@ -1,1 +1,1 @@
-The column space of a [[matrix]] contains all [combinations](linear-combination) of its columns. To claim an $n$-dimensional space, it has to spring from $n$ [independent](linear-independence) columns that are at least $n$-tall.
+The column space of a [[matrix]] contains all [combinations](linear-combination) of its columns.

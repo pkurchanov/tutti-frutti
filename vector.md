@@ -1,3 +1,8 @@
-A vector is an element of a [vector space](vector-space). You can multiply it by some [[scalar]]. Or [add it up](vector-addition) with another vector. Or [do both](linear-combination), which implicitly happens in the latter case anyway: $$v+w=1v+1w$$
+A vector is an element of a [vector space](vector-space). On it the following operations are defined:
+- multiplication by a [[scalar]]
+- [addition with another vector](vector-addition)
+- [both at once](linear-combination)
+- [dot product](dot-product)
+- [cross product](cross-product).
 
 See also: [[matrix]].
