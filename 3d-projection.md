@@ -1,7 +1,9 @@
 ![[3d-projection.png|342]]
 One magical application of [projective geometry](projective-geometry), with incantations like
 ```scheme
-;;; TODO: state the coordinate system assumed
+;;; Assuming the origin point at the center of the screen,
+;;; x, y = 1 at the right and upper edge respectively,
+;;; and positive z stretching away from the viewer.
 
 (define (focal-length fov)
   (/ 1
