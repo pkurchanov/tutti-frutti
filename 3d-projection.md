@@ -1,4 +1,3 @@
-![[3d-projection.png|342]]
 One magical application of [projective geometry](projective-geometry), with incantations like
 ```scheme
 ;;; Assuming the origin point at the center of the screen,
