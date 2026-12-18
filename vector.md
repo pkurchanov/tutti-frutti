@@ -6,4 +6,4 @@ You can also do things like
 - [dot product](dot-product)
 - [cross product](cross-product) etc.
 
-See also: [[matrix]].
+For a bunch of vectors glued neatly together see [[matrix]].
