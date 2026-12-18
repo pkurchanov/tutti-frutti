@@ -1,4 +1,4 @@
-One magical application of [projective geometry](projective-geometry), with incantations like
+One magical application of [projective geometry](projective%20geometry.md), with incantations like
 ```scheme
 ;;; Assuming the origin point at the center of the screen,
 ;;; x, y = 1 at the right and upper edge respectively,
