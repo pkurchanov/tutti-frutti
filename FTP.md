@@ -1,1 +1,1 @@
-- [Core spec](https://www.rfc-editor.org/info/rfc959/)
+- [Specification](https://www.rfc-editor.org/info/rfc959/)
