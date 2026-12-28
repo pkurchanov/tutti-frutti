@@ -1,1 +1,1 @@
-Hardware whose outward appearance conflicts with its intended usage. Push doors with pully handles.
+Design that conflicts with intended usage. Push doors with handles begging to be pulled.
