@@ -1,1 +1,0 @@
-- [Specification](https://www.rfc-editor.org/info/rfc8200/)
